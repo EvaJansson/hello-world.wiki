@@ -8,7 +8,7 @@ Version 1.2
 Innehållsförteckning
 1.	Introduktion	2
 2.	Övergripande krav	2
-3.	Skapa konto	2
+[Skapa konto](Skapa konto)
 3.1.	Krav	2
 4.	Min profil	3
 5.	Storage	3
