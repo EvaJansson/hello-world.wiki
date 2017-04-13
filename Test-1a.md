@@ -36,17 +36,17 @@ Innehållsförteckning
 10.	Förvaltning/superadmin	11
 11.	Kundtjänst	12
 
-1.	Introduktion
+# 1.0	Introduktion
 Dokumentet bygger på workshops och prototyp.
 Länk till prototyp https://projects.invisionapp.com/share/X5AD3ZP6Y#/screens/217798988
 
-2.	Övergripande krav
-•	Det ska vara enkelt att hyra ut storage
-•	Det ska vara enkelt att hyra storage
-•	Systemet ska vara säkert för hyresvärd och hyresgäst
-•	Systemet ska följa GDPR
-•	Systemet ska följa WCAG AA
-•	Systemet ska fungera i alla moderna webbläsare
+# 2.0	Övergripande krav
+* Det ska vara enkelt att hyra ut storage
+* Det ska vara enkelt att hyra storage
+* Systemet ska vara säkert för hyresvärd och hyresgäst
+* Systemet ska följa GDPR
+* Systemet ska följa WCAG AA
+* Systemet ska fungera i alla moderna webbläsare
 
 3.	Skapa konto
 1.	Användaren klickar på ”Skapa konto” 
